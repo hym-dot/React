@@ -1,0 +1,13 @@
+body {
+    background-color: aliceblue;
+}
+*{
+    margin: 3px;
+    color: #fff;
+}
+.content {
+    display: flex;
+}
+.content >*{
+    flex:1
+}

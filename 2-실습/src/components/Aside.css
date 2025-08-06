@@ -1,0 +1,27 @@
+aside {
+    flex: 1;
+    background-color: teal;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.aside-links {
+  color: black;
+  padding: 10px 15px;
+  list-style-type: square;
+  margin-top: 10px;
+}
+
+.aside-links li {
+  margin: 8px 0;
+}
+
+.aside-links a {
+  color: black;
+  text-decoration: none;
+}
+
+.aside-links a:hover {
+  text-decoration: underline;
+}

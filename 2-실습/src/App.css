@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: greenyellow;
+  text-align: center;
+}
+
+div {
+  max-width: 900px;
+  margin: 30px auto;
+}
+.wrapper {
+  background-color: limegreen; 
+  padding: 20px; 
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  height: 200px;
+}
+.app {
+  width: 90%;
+  max-width: 960px;
+  margin: 20px auto;
+  background-color: white;
+  border: 5px solid limegreen;
+  box-sizing: border-box;
+}
